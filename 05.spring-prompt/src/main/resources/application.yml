@@ -4,7 +4,7 @@ server:
 spring:
   ai:
     openai:
-      api-key: "GROQ_API_KEY"
+      api-key: "cd"
       base-url: "https://api.groq.com/openai/v1"
       chat:
         model: "qwen/qwen3.8-27b"
